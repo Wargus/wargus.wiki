@@ -1,6 +1,7 @@
 Goal of this tutorial is to get a developer setup and run wargus without installation.
 
-Get current building information from the  maintained Travis CI build file:
+# Building of stratagus
+Get current building information from the  maintained Travis CI build files:
 .travis.yml
 
 So first install the dependency packages for building (tested on Ubuntu 20.04 and RetroPie):
@@ -16,10 +17,22 @@ clone the stratagus source on change to this folder
 
 clone the wargus source code and change to this folder
 
+# Building of wargus
 > cmake CMakeLists.txt -DSTRATAGUS=/path/to/binary/stratagus -DSTRATAGUS_INCLUDE_DIR="/path/to/folder/stratagus/gameheaders"
 - in case you activated stratagus debug options -DENABLE_DEV=ON please use stratagus-dbg binary
 - insert in -DSTRATAGUS_INCLUDE_DIR the correct folder to your stratagus gameheaders fir
 > make
 
+# Data extraction process for Warcraft II
 
+- change to wargus folder
+
+> ./wargus
+- follow the dialog process and point to your Warcraft CD or folder
+- this takes some minutes
+
+# Running Wargus
+- change to wargus folder
+> /path/to/binary/stratagus -d /path/to/wargus/data
+- the default directory for data is $HOME/.stratagus/data.Wargus
 
