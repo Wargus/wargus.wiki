@@ -12,14 +12,14 @@ clone the stratagus source on change to this folder
 
 > cmake CMakeLists.txt
 - check if the needed switches are activated (-D) otherwise run again with the needed switches
-- -DENABLE_DEV=ON is helpful in case you provide bug reports (but please note the binary is then stratagus-dbg instead of stratagus
+- -DENABLE_DEV=ON and  -DCMAKE_BUILD_TYPE=Debug is helpful in case you provide bug reports (but please note the binary is then stratagus-dbg instead of stratagus
 > make
 
 clone the wargus source code and change to this folder
 
 ## Building of wargus
 > cmake CMakeLists.txt -DSTRATAGUS=/path/to/binary/stratagus -DSTRATAGUS_INCLUDE_DIR="/path/to/folder/stratagus/gameheaders"
-- in case you activated stratagus debug options -DENABLE_DEV=ON please use stratagus-dbg binary
+- in case you activated stratagus debug options  -DCMAKE_BUILD_TYPE=Debug and -DENABLE_DEV=ON please use stratagus-dbg binary
 - insert in -DSTRATAGUS_INCLUDE_DIR the correct folder to your stratagus gameheaders fir
 > make
 
