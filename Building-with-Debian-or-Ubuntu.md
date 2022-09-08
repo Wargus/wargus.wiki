@@ -12,15 +12,16 @@ clone the stratagus source on change to this folder
 
 > cmake CMakeLists.txt
 - check if the needed switches are activated (-D) otherwise run again with the needed switches
-- -DENABLE_DEV=ON and  -DCMAKE_BUILD_TYPE=Debug is helpful in case you provide bug reports (but please note the binary is then stratagus-dbg instead of stratagus
+- -DENABLE_DEV=ON -DCMAKE_BUILD_TYPE=Debug is helpful in case you provide bug reports (but please note the binary is then stratagus-dbg instead of stratagus
+- in case you use system LUA5.1 instead of the vendored version add -DLUA_INCLUDE_DIR=/usr/include/lua5.1 (or where ever your headers are)
 > make
 
 clone the wargus source code and change to this folder
 
 ## Building of wargus
 > cmake CMakeLists.txt -DSTRATAGUS=/path/to/binary/stratagus -DSTRATAGUS_INCLUDE_DIR="/path/to/folder/stratagus/gameheaders"
-- in case you activated stratagus debug options  -DCMAKE_BUILD_TYPE=Debug and -DENABLE_DEV=ON please use stratagus-dbg binary
-- insert in -DSTRATAGUS_INCLUDE_DIR the correct folder to your stratagus gameheaders fir
+- in case you activated stratagus debug options -DCMAKE_BUILD_TYPE=Debug please use stratagus-dbg binary
+- insert in -DSTRATAGUS_INCLUDE_DIR the correct folder to your stratagus gameheaders
 > make
 
 ## Data extraction process for Warcraft II
