@@ -2,6 +2,7 @@ Goal of this tutorial is to get a developer setup and run wargus without install
 
 ## Building of stratagus
 [Building on Linux](https://github.com/Wargus/stratagus/wiki/Building-on-Linux)
+
 [Building on macOS](https://github.com/Wargus/stratagus/wiki/Building-on-macOS)
 
 clone the wargus source code and change to this folder
